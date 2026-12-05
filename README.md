@@ -1,12 +1,16 @@
+<p align="center">
+  <img src="./Pixels/RedLive.jpg"
+       alt="RedLive — ProviderBotz Live TV"
+       width="100%">
+</p>
+
+
 <div align="center">
-
-<img src="./Pixels/RedLive.jpg" alt="RedLive — ProviderBotz Live TV Banner" width="100%" style="border-radius: 16px;" />
-
-<br /><br />
 
 # 𝐑ᴇᴅ𝐋ɪᴠᴇ — ProviderBotz Live TV
 
-**Fast, 100% Ad-Free, Lightweight Multi-Country Live TV Streaming Web App**  
+**Fast, 100% Ad-Free, Lightweight Multi-Country Live TV Streaming Web App**
+
 *Built for 4G Mobile Networks, Telegram Mini App & YouTube Style Application*
 
 <p>
@@ -21,7 +25,7 @@
   </a>
 </p>
 
-
+</div>
 
 
 ## ⚡ Optimized for 4G & Smooth Streaming
